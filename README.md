@@ -1,46 +1,58 @@
-<h1 align="center">Hi 👋, I'm Karan Bhatt</h1>
-<h3 align="center">A passionate Data Scientist and Data Analyst with vast interest in Machine Learning and Artificial Intelligence.</h3>
-<img align="right" alt="Coding" width="400" src="https://digitalcreativemind.com/wp-content/uploads/2021/06/Analytics_amp_Data_Science.gif">
+<h1 align="center">Karan Bhatt</h1>
+<p align="center"><b>Founder and technology consulting leader · Ahmedabad, India</b><br/>
+Building enterprise software, AI and Industry 4.0 ventures, from the first roadmap to the system that runs in production.</p>
 
-- 🔭 I’m currently working as a **Freelancer.**
-  
-- 🌱 I’m currently learning **all the amazing things one can achieve with data.**
-
-- 👨‍💻 All of my projects are available at [[https://github.com/krnbhtt.](https://krnbhtt.github.io/)]
-
-- 💬 Ask me about **my journey and interest in AI and how I transitioned from Computer Engineer to AI, and Data Science/analytics.**
-
-- 📫 You can reach me on: **karanbhattofficial@gmail.com**
-
-<!-- I'm Open to Work -->
-<h3 align="left">I'm Open to Work</h3>
-
-<p align="left">
-  I'm seeking new opportunities to apply my data analytics skills to extract meaningful insights and enable data-driven decision-making. My experience includes:
+<p align="center">
+  <a href="https://karan.karaninfosys.com">Website</a> ·
+  <a href="https://ideentrix.com">IDEENTRIX</a> ·
+  <a href="https://www.linkedin.com/in/karanbhatt1/">LinkedIn</a> ·
+  <a href="https://x.com/bhatt_karan_">X</a> ·
+  <a href="https://www.instagram.com/bhatt_karan_">Instagram</a> ·
+  <a href="https://www.threads.com/@bhatt_karan_">Threads</a> ·
+  <a href="https://www.facebook.com/bhatt.karan.3">Facebook</a>
 </p>
 
-- 📊 Statistical analysis and modeling 
-- 📈 Data visualization and dashboard creation
-- 🧮 Machine learning and predictive analytics
-- 🛠️ SQL, Python, Excel and PowerBI
-- 🗣️ Communicating technical insights to stakeholders 
+---
 
-<p align="left">
-  If you have any data scientist/analyst roles available, I'd love to hear from you!
-</p>
+## About me
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/karanbhatt1/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="karanbhatt" height="20" width="30" /> LinkedIn</a>
-  <a href="mailto:karanbhattofficial@gmail.com" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Mail_%28iOS%29.svg"  alt="email" height="20" width="30" /> Email</a>
-</p>
-<!--
-**krnbhtt/krnbhtt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I lead technology ventures that turn business problems into working systems: ERP and CRM, commerce, AI-driven automation and custom software. My path runs from computer engineering and IT infrastructure, through an MSc in Artificial Intelligence, to building and advising companies. I prefer outcomes that ship over plans that stay on slides.
+
+## What I'm building
+
+| Venture | Role | Focus |
+|---|---|---|
+| **[IDEENTRIX Private Limited](https://ideentrix.com)** · Ahmedabad | Founding Director, Co-Founder, CEO and COO | IT and digital transformation consulting, ERP and CRM, e-commerce, AI and automation, web and mobile |
+| **Karan Infosys** · Ahmedabad, est. 2006 | Head of IT Consulting | Enterprise technology consulting |
+| **AUTOEMATIO** | Co-Founder (since Sep 2022) | Industry 4.0 automation |
+| **VOLT WATT SOLUTIONS** | Co-Founder (since Jan 2026) | Power quality hardware |
+| **NxTPerson Private Limited** | Associate Founder (since Jul 2026) | AI agritech for farmer profitability |
+| **Residync Technologies Private Limited** | Founder | — |
+| **IIM Nexus** | Founder | — |
+
+Beyond these, I have invested in, mentored and advised 6+ startups across healthcare, fintech, edtech and ITES since Aug 2025, and I teach as guest faculty at several colleges.
+
+## Education
+
+- **Executive MBA**, IIM Sambalpur (batch 2025–27)
+- **MSc Artificial Intelligence**, University of Essex, UK
+
+## Tech I work with
+
+- **Data and AI:** data science, Python, machine learning and deep learning
+- **Web:** React 18, TypeScript, Next.js, Node.js, FastAPI
+- **Mobile:** Flutter
+- **Backend and cloud:** Supabase, Firebase
+- **Business platforms:** Frappe / ERPNext, Zoho
+
+## Selected public work
+
+- **[RankForge](https://github.com/krnbhtt/RankForge)**: a TypeScript monorepo (Next.js studio, worker and preview service) that captures an e-commerce product page, profiles competitors, scores the page and rebuilds it section by section.
+- **[Federated Learning with Object Detection](https://github.com/krnbhtt/Federated-Learning-with-Object-Detection)**: server and client notebooks demonstrating federated learning for object detection, from my MSc dissertation work on privacy-preserving edge AI.
+- **[UK Traffic Commissioner data automation](https://github.com/krnbhtt/Automated-Data-Analysis-and-Visualization-for-UK-Traffic-Commissioner-Authorities)**: Python ETL, SQL and Power BI dashboards over UK goods and public service vehicle licensing data.
+
+Company work lives in the **[IDEENTRIX](https://github.com/IDEENTRIX)** organisation.
+
+## Let's connect
+
+For consulting, partnerships or speaking, reach me through [karan.karaninfosys.com](https://karan.karaninfosys.com) or [LinkedIn](https://www.linkedin.com/in/karanbhatt1/).
