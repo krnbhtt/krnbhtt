@@ -57,7 +57,7 @@ Founding Director, CEO & COO at [Ideentrix Private Limited](https://www.ideentri
 | Venture | Role | Focus |
 | --- | --- | --- |
 | [Ideentrix Private Limited](https://www.ideentrix.com) | Founding Director, Co-Founder, CEO & COO | IT services, custom software, and SaaS products. Ahmedabad. CIN `U62011GJ2026PTC182890`. |
-| [Karan Infosys](https://karaninfosys.com) | Head of IT Consulting | 360° IT consulting and enterprise infrastructure. Ahmedabad. Established 2006. |
+| [Karan Infosys](https://karaninfosys.com) | Head of IT Consulting | IT infrastructure, cloud & managed services and enterprise infrastructure. Ahmedabad. Established 2006. |
 | [AUTOEMATIO](https://autoematio.com) | Co-Founder | Industry 4.0 and industrial automation. Since September 2022. |
 | NxTPerson Private Limited | Associate Founder | Since July 2026. |
 
