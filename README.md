@@ -1,7 +1,5 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Karan Bhatt — Founding Director, CEO &amp; COO at Ideentrix | IT Consulting, Industry 4.0 &amp; SaaS Architecture | Ahmedabad, India" src="assets/banner.svg" width="100%">
-</picture>
+<img width="100%" alt="Karan Bhatt — Founding Director, CEO &amp; COO at Ideentrix | IT Consulting, Industry 4.0 &amp; SaaS Architecture | Ahmedabad, India" src="assets/banner.svg#gh-light-mode-only">
+<img width="100%" alt="Karan Bhatt — Founding Director, CEO &amp; COO at Ideentrix | IT Consulting, Industry 4.0 &amp; SaaS Architecture | Ahmedabad, India" src="assets/banner-dark.svg#gh-dark-mode-only">
 
 <div align="center">
 
