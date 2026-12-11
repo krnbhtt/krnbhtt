@@ -1,46 +1,23 @@
-<h1 align="center">Hi 👋, I'm Karan Bhatt</h1>
-<h3 align="center">A passionate Data Scientist and Data Analyst with vast interest in Machine Learning and Artificial Intelligence.</h3>
-<img align="right" alt="Coding" width="400" src="https://digitalcreativemind.com/wp-content/uploads/2021/06/Analytics_amp_Data_Science.gif">
+# Karan Bhatt
 
-- 🔭 I’m currently working as a **Freelancer.**
-  
-- 🌱 I’m currently learning **all the amazing things one can achieve with data.**
+Tech entrepreneur and transformation advisor in Ahmedabad, India. I connect business software and AI, IT infrastructure, and industrial technology to modernize traditional businesses across India and the United States.
 
-- 👨‍💻 All of my projects are available at [[https://github.com/krnbhtt.](https://krnbhtt.github.io/)]
+## Companies
 
-- 💬 Ask me about **my journey and interest in AI and how I transitioned from Computer Engineer to AI, and Data Science/analytics.**
+| Company | What it does | My role |
+|---|---|---|
+| [Ideentrix Private Limited](https://www.ideentrix.com) | Zoho, ERP, CRM and AI workflow automation | Founding Director, Co-Founder, CEO & COO |
+| [Karan Infosys](https://karaninfosys.com) | IT infrastructure, cloud and managed services since 2006 | Head of IT Consulting |
+| [AUTOEMATIO](https://autoematio.com) | Embedded hardware, IoT and robotics for Industry 4.0 | Co-Founder |
 
-- 📫 You can reach me on: **karanbhattofficial@gmail.com**
+The companies are separate, each with its own team and focus.
 
-<!-- I'm Open to Work -->
-<h3 align="left">I'm Open to Work</h3>
+## Background
 
-<p align="left">
-  I'm seeking new opportunities to apply my data analytics skills to extract meaningful insights and enable data-driven decision-making. My experience includes:
-</p>
+Master's in Artificial Intelligence (University of Essex), B.E. Computer Engineering (GTU), Executive MBA candidate at IIM Sambalpur.
 
-- 📊 Statistical analysis and modeling 
-- 📈 Data visualization and dashboard creation
-- 🧮 Machine learning and predictive analytics
-- 🛠️ SQL, Python, Excel and PowerBI
-- 🗣️ Communicating technical insights to stakeholders 
+## Find me
 
-<p align="left">
-  If you have any data scientist/analyst roles available, I'd love to hear from you!
-</p>
+[Website](https://karan.karaninfosys.com) · [LinkedIn](https://www.linkedin.com/in/karanbhatt1)
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/karanbhatt1/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="karanbhatt" height="20" width="30" /> LinkedIn</a>
-  <a href="mailto:karanbhattofficial@gmail.com" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Mail_%28iOS%29.svg"  alt="email" height="20" width="30" /> Email</a>
-</p>
-<!--
-**krnbhtt/krnbhtt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Repositories here are personal projects and product experiments. For company work, use the company sites above.
